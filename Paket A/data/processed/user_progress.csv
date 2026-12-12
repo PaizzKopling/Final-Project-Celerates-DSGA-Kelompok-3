@@ -1,0 +1,11 @@
+user_id,name,computed_trend,total_sessions,total_distance_km,total_duration_min,active_weeks,weeks_target_met,pace_weeks_1_3,pace_last_3_weeks,pace_change_percent,avg_weekly_km_weeks_1_3,avg_weekly_km_last_3_weeks,avg_weekly_min_last_3_weeks,rec_next_week_km,rec_next_week_minutes
+U01,Rina Aprilia,membaik,26,84.79,697.49,10,3,8.71,7.84,-10.0,6.73,10.07,78.9,11.1,87.0
+U02,Budi Santoso,stabil,49,180.92,1938.93,10,10,10.69,10.74,0.5,17.08,18.38,197.51,19.3,207.0
+U03,Sari Wulandari,membaik,39,281.59,1652.32,10,6,6.12,5.64,-7.8,22.18,32.7,184.46,36.0,203.0
+U04,Dimas Prakoso,stabil,49,489.24,2391.14,10,4,4.87,4.91,0.8,49.88,50.15,246.19,52.7,258.0
+U05,Ayu Lestari,membaik,38,114.74,1084.23,10,8,10.05,9.07,-9.8,10.69,13.77,124.89,15.1,137.0
+U06,Hendra Wijaya,stabil,34,98.84,1213.49,9,7,12.2,12.32,1.0,11.65,11.63,143.23,12.2,150.0
+U07,Tiara Maharani,stabil,36,136.12,991.82,9,9,7.28,7.27,-0.1,15.0,15.12,109.97,15.9,115.0
+U08,Fajar Nugroho,membaik,24,69.17,611.95,10,6,9.46,8.45,-10.7,5.38,9.82,82.97,10.8,91.0
+U09,Maya Kusuma,membaik,47,192.44,1759.69,10,10,9.44,8.83,-6.5,19.06,18.63,164.57,20.5,181.0
+U10,Eko Prasetyo,menurun,49,535.97,2703.37,10,9,4.96,5.3,6.9,53.03,55.63,294.63,50.1,265.0

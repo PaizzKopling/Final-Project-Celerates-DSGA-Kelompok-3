@@ -1,0 +1,11 @@
+.env
+vector_db/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+Paket E/workspace/
+Paket E/eval_results/
+*.zip
+*.zip
+*.zip

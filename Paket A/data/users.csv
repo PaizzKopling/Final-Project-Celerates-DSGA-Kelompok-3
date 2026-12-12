@@ -1,0 +1,11 @@
+user_id,name,age,fitness_level,preferred_activity,weekly_target_minutes,personal_goal
+U01,Rina Aprilia,22,beginner,running,70,meningkatkan stamina
+U02,Budi Santoso,54,intermediate,walking,150,menjaga kebugaran
+U03,Sari Wulandari,17,intermediate,running,160,meningkatkan jarak tempuh
+U04,Dimas Prakoso,35,advanced,running,240,meningkatkan stamina
+U05,Ayu Lestari,31,beginner,both,100,menjaga kebugaran
+U06,Hendra Wijaya,61,beginner,walking,120,menjaga kebugaran
+U07,Tiara Maharani,25,intermediate,both,100,meningkatkan stamina
+U08,Fajar Nugroho,40,beginner,running,60,meningkatkan jarak tempuh
+U09,Maya Kusuma,45,intermediate,both,150,menjaga kebugaran
+U10,Eko Prasetyo,38,advanced,running,250,meningkatkan jarak tempuh

@@ -1,0 +1,11 @@
+activity_id,user_id,date,activity_type,distance_km,duration_min,avg_heart_rate,max_heart_rate,reject_reason
+X003,U01,2026-10-01,running,0.0,0,,,zero_distance_or_duration
+A0165,U05,2026-09-30,walking,3.29,36.63,123,140,duplicate_row
+A0180,U05,2026-10-28,walking,3.29,34.75,116,131,duplicate_row
+X001,U99,2026-10-14,running,5.0,30.0,150,170,unknown_user
+A0269,U07,2026-12-02,running,4.26,27.62,159,173,duplicate_row
+A0341,U09,2026-12-04,walking,4.92,44.8,121,141,duplicate_row
+A0349,U10,2026-10-06,running,9.42,45.87,150,169,duplicate_row
+A0371,U10,2026-11-07,running,15.74,75.98,147,162,duplicate_row
+X002,,2026-10-20,walking,3.0,35.0,110,125,missing_user
+X004,U02,2030-05-17,walking,3.5,37.0,111,123,future_date

@@ -1,0 +1,54 @@
+activity_id,issue_type,column,raw_value,expected_clean_value,expected_action
+A0248,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0081,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0289,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0327,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0366,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0243,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0163,missing_hr,avg_heart_rate;max_heart_rate,(kosong),(kosong/NaN),hr_missing
+A0319,hr_outlier,avg_heart_rate,280,(kosong/NaN),hr_invalid_to_nan
+A0113,hr_outlier,avg_heart_rate,0,(kosong/NaN),hr_invalid_to_nan
+A0190,hr_outlier,avg_heart_rate,0,(kosong/NaN),hr_invalid_to_nan
+A0200,hr_outlier,avg_heart_rate,250,(kosong/NaN),hr_invalid_to_nan
+A0103,hr_outlier,avg_heart_rate,25,(kosong/NaN),hr_invalid_to_nan
+A0355,distance_in_meters,distance_km,10050,10.05,meter_to_km
+A0271,distance_in_meters,distance_km,3750,3.75,meter_to_km
+A0274,distance_in_meters,distance_km,1660,1.66,meter_to_km
+A0005,distance_in_meters,distance_km,2340,2.34,meter_to_km
+A0083,distance_in_meters,distance_km,5790,5.79,meter_to_km
+A0138,duration_mmss,duration_min,41:18,41.3,mmss_to_minutes
+A0357,duration_mmss,duration_min,63:40,63.67,mmss_to_minutes
+A0031,duration_mmss,duration_min,38:33,38.55,mmss_to_minutes
+A0296,duration_mmss,duration_min,43:23,43.38,mmss_to_minutes
+A0122,duration_mmss,duration_min,45:39,45.65,mmss_to_minutes
+A0262,duration_mmss,duration_min,31:16,31.27,mmss_to_minutes
+A0308,negative_distance,distance_km,-3.26,3.26,abs_distance
+A0179,negative_distance,distance_km,-2.89,2.89,abs_distance
+A0129,negative_distance,distance_km,-12.58,12.58,abs_distance
+A0351,activity_type_label,activity_type,' run',running,normalize_type
+A0093,activity_type_label,activity_type,'RUNNING',running,normalize_type
+A0013,activity_type_label,activity_type,' run',running,normalize_type
+A0120,activity_type_label,activity_type,'Run',running,normalize_type
+A0311,activity_type_label,activity_type,' walk',walking,normalize_type
+A0378,activity_type_label,activity_type,' run',running,normalize_type
+A0177,activity_type_label,activity_type,'WALKING',walking,normalize_type
+A0045,activity_type_label,activity_type,'jalan kaki',walking,normalize_type
+A0086,activity_type_label,activity_type,'Lari ',running,normalize_type
+A0314,activity_type_label,activity_type,'Jalan ',walking,normalize_type
+A0350,date_format_dmy,date,08/10/2026,2026-10-08,parse_dmy_date
+A0027,date_format_dmy,date,28/09/2026,2026-09-28,parse_dmy_date
+A0340,date_format_dmy,date,03/12/2026,2026-12-03,parse_dmy_date
+A0071,date_format_dmy,date,30/11/2026,2026-11-30,parse_dmy_date
+A0023,date_format_dmy,date,25/11/2026,2026-11-25,parse_dmy_date
+A0264,date_format_dmy,date,24/11/2026,2026-11-24,parse_dmy_date
+A0228,date_format_dmy,date,23/11/2026,2026-11-23,parse_dmy_date
+A0165,duplicate_row,(seluruh baris),muncul 2 kali,muncul 1 kali,drop_duplicate
+A0341,duplicate_row,(seluruh baris),muncul 2 kali,muncul 1 kali,drop_duplicate
+A0371,duplicate_row,(seluruh baris),muncul 2 kali,muncul 1 kali,drop_duplicate
+A0180,duplicate_row,(seluruh baris),muncul 2 kali,muncul 1 kali,drop_duplicate
+A0349,duplicate_row,(seluruh baris),muncul 2 kali,muncul 1 kali,drop_duplicate
+A0269,duplicate_row,(seluruh baris),muncul 2 kali,muncul 1 kali,drop_duplicate
+X001,unknown_user,(seluruh baris),U99,(baris dibuang),drop_row
+X002,missing_user,(seluruh baris),(kosong),(baris dibuang),drop_row
+X003,zero_distance_or_duration,(seluruh baris),0 km / 0 menit,(baris dibuang),drop_row
+X004,future_date,(seluruh baris),2030-05-17,(baris dibuang),drop_row

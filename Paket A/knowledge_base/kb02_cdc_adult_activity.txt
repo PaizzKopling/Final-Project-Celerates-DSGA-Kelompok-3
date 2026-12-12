@@ -1,0 +1,43 @@
+---
+doc_id: KB02
+title: CDC - Adult Physical Activity Recommendations (summary)
+source_name: US Centers for Disease Control and Prevention (CDC)
+source_url: https://www.cdc.gov/physical-activity-basics/guidelines/adults.html
+source_page_date: 2023-12-20
+accessed_date: 2026-12-10
+language: en
+topics: weekly activity targets for adults, moderate vs vigorous minutes, muscle strengthening, spreading activity across the week
+---
+
+## Why activity matters
+The CDC describes physical activity as one of the most important things adults can do for their health. Physical activity means any movement that gets the body going, and it supports both physical and mental health.
+
+## Weekly aerobic target
+The recommendation follows the Physical Activity Guidelines for Americans. For aerobic (cardio) activity, an adult should reach one of these each week:
+- 150 minutes of moderate-intensity activity, such as brisk walking; or
+- 75 minutes of vigorous-intensity activity, such as jogging or running; or
+- an equivalent mix of moderate and vigorous activity.
+
+## Muscle strengthening
+On top of the aerobic target, adults need muscle-strengthening activity on at least 2 days per week. The activities should work all the major muscle groups: legs, hips, back, abdomen, chest, shoulders and arms.
+
+## Three ways to meet the guideline
+- Example 1: 150 minutes of moderate aerobic activity (for example 30 minutes a day on 5 days) plus muscle strengthening on 2 or more days.
+- Example 2: 75 minutes of vigorous aerobic activity (jogging or running) plus muscle strengthening on 2 or more days.
+- Example 3: an equivalent combination of moderate and vigorous aerobic activity across 2 or more days, plus muscle strengthening on 2 or more days.
+
+## It does not have to be done all at once
+150 minutes can sound like a lot, but the time can be spread over the week and broken into smaller pieces. A simple pattern is 30 minutes a day, 5 days a week.
+
+## Some activity is better than none
+Adults who sit less and do any amount of moderate or vigorous activity get some health benefits. The CDC's message is to move more and sit less.
+
+## Going beyond the minimum
+Doing more than 150 minutes of moderate activity, or more than 75 minutes of vigorous activity, or an equivalent mix, brings even more health benefits.
+
+## Quick facts
+- Moderate target for adults: 150 minutes per week.
+- Vigorous target for adults: 75 minutes per week.
+- Muscle strengthening: at least 2 days per week, all major muscle groups.
+- Example schedule: 30 minutes a day, 5 days a week.
+- Activity can be split into shorter chunks during the week.

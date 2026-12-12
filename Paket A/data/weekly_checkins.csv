@@ -1,0 +1,101 @@
+user_id,week_number,feeling_score,note
+U01,1,3,"Biasa saja, kadang malas"
+U01,2,4,Napas terasa lebih teratur
+U01,3,4,Napas terasa lebih teratur
+U01,4,4,"Cukup baik, mulai terbiasa"
+U01,5,3,"Lumayan, jadwal agak padat"
+U01,6,3,"Biasa saja, kadang malas"
+U01,7,4,Napas terasa lebih teratur
+U01,8,4,Napas terasa lebih teratur
+U01,9,5,Latihan terasa ringan minggu ini
+U01,10,5,Merasa segar dan bersemangat
+U02,1,5,Merasa segar dan bersemangat
+U02,2,5,Latihan terasa ringan minggu ini
+U02,3,4,"Cukup baik, mulai terbiasa"
+U02,4,4,"Cukup baik, mulai terbiasa"
+U02,5,4,"Cukup baik, mulai terbiasa"
+U02,6,5,Latihan terasa ringan minggu ini
+U02,7,4,"Cukup baik, mulai terbiasa"
+U02,8,5,Merasa segar dan bersemangat
+U02,9,4,Napas terasa lebih teratur
+U02,10,3,"Lumayan, jadwal agak padat"
+U03,1,4,"Cukup baik, mulai terbiasa"
+U03,2,5,Merasa segar dan bersemangat
+U03,3,3,"Biasa saja, kadang malas"
+U03,4,4,"Cukup baik, mulai terbiasa"
+U03,5,3,"Biasa saja, kadang malas"
+U03,6,4,Napas terasa lebih teratur
+U03,7,4,Napas terasa lebih teratur
+U03,8,4,Napas terasa lebih teratur
+U03,9,4,"Cukup baik, mulai terbiasa"
+U03,10,4,"Cukup baik, mulai terbiasa"
+U04,1,4,Napas terasa lebih teratur
+U04,2,5,Latihan terasa ringan minggu ini
+U04,3,4,Napas terasa lebih teratur
+U04,4,4,"Cukup baik, mulai terbiasa"
+U04,5,5,Latihan terasa ringan minggu ini
+U04,6,3,"Biasa saja, kadang malas"
+U04,7,4,Napas terasa lebih teratur
+U04,8,5,Latihan terasa ringan minggu ini
+U04,9,5,Merasa segar dan bersemangat
+U04,10,3,"Lumayan, jadwal agak padat"
+U05,1,4,"Cukup baik, mulai terbiasa"
+U05,2,4,"Cukup baik, mulai terbiasa"
+U05,3,4,Napas terasa lebih teratur
+U05,4,4,"Cukup baik, mulai terbiasa"
+U05,5,5,Latihan terasa ringan minggu ini
+U05,6,4,"Cukup baik, mulai terbiasa"
+U05,7,4,"Cukup baik, mulai terbiasa"
+U05,8,4,Napas terasa lebih teratur
+U05,9,5,Latihan terasa ringan minggu ini
+U05,10,4,Napas terasa lebih teratur
+U06,1,3,"Lumayan, jadwal agak padat"
+U06,2,4,Napas terasa lebih teratur
+U06,3,3,"Lumayan, jadwal agak padat"
+U06,4,3,"Biasa saja, kadang malas"
+U06,5,2,Kurang tidur dan mudah lelah
+U06,6,3,Tidak olahraga minggu ini karena ada acara keluarga
+U06,7,3,"Lumayan, jadwal agak padat"
+U06,8,4,"Cukup baik, mulai terbiasa"
+U06,9,2,Badan terasa berat
+U06,10,2,Kurang tidur dan mudah lelah
+U07,1,4,"Cukup baik, mulai terbiasa"
+U07,2,3,"Biasa saja, kadang malas"
+U07,3,4,"Cukup baik, mulai terbiasa"
+U07,4,3,"Biasa saja, kadang malas"
+U07,5,2,"Minggu ujian akhir, tidak sempat olahraga"
+U07,6,3,"Biasa saja, kadang malas"
+U07,7,2,Kurang tidur dan mudah lelah
+U07,8,2,Kurang tidur dan mudah lelah
+U07,9,4,"Cukup baik, mulai terbiasa"
+U07,10,2,Badan terasa berat
+U08,1,4,Napas terasa lebih teratur
+U08,2,4,"Cukup baik, mulai terbiasa"
+U08,3,4,"Cukup baik, mulai terbiasa"
+U08,4,4,"Cukup baik, mulai terbiasa"
+U08,5,2,"Lembur kerja, hanya sempat olahraga sekali"
+U08,6,3,"Masih padat, olahraga sekali saja"
+U08,7,4,Napas terasa lebih teratur
+U08,8,3,"Biasa saja, kadang malas"
+U08,9,4,Napas terasa lebih teratur
+U08,10,3,"Biasa saja, kadang malas"
+U09,1,4,"Cukup baik, mulai terbiasa"
+U09,2,3,"Biasa saja, kadang malas"
+U09,3,5,Merasa segar dan bersemangat
+U09,4,4,Napas terasa lebih teratur
+U09,5,3,"Lumayan, jadwal agak padat"
+U09,6,4,"Cukup baik, mulai terbiasa"
+U09,7,4,Napas terasa lebih teratur
+U09,8,5,Merasa segar dan bersemangat
+U09,9,5,Merasa segar dan bersemangat
+U09,10,3,"Lumayan, jadwal agak padat"
+U10,1,4,Napas terasa lebih teratur
+U10,2,4,Napas terasa lebih teratur
+U10,3,5,Merasa segar dan bersemangat
+U10,4,4,Napas terasa lebih teratur
+U10,5,4,"Cukup baik, mulai terbiasa"
+U10,6,4,"Cukup baik, mulai terbiasa"
+U10,7,4,"Cukup baik, mulai terbiasa"
+U10,8,2,"Kurang tidur karena lembur, kaki terasa berat"
+U10,9,2,Larinya terasa berat dan napas cepat habis
+U10,10,1,Sangat lelah minggu ini

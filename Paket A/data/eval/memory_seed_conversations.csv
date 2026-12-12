@@ -1,0 +1,21 @@
+conv_id,user_id,session_date,turn_no,role,message
+C01,U01,2026-10-05,1,user,Aku lebih suka lari pagi jam 5.30 di sekitar Taman Bungkul sebelum berangkat kuliah.
+C01,U01,2026-10-05,2,assistant,"Siap, aku catat. Lari pagi jam 05.30 di sekitar Taman Bungkul cocok dengan jadwal kuliahmu."
+C02,U01,2026-11-02,1,user,Aku sudah daftar fun run 5K tanggal 20 Desember 2026. Tolong bantu persiapannya ya.
+C02,U01,2026-11-02,2,assistant,Keren! Fun run 5K pada 20 Desember 2026 sudah kucatat. Kita naikkan jarak lari secara bertahap sampai hari itu.
+C03,U03,2026-10-19,1,user,Aku mau ikut lomba 10K tanggal 14 Februari 2027. Bantu naikkan jaraknya pelan-pelan ya.
+C03,U03,2026-10-19,2,assistant,"Baik, target lomba 10K pada 14 Februari 2027 kucatat. Kita bangun jarak mingguanmu secara bertahap."
+C04,U03,2026-11-09,1,user,Aku tidak bisa lari hari Rabu karena ada kelas malam. Jadwalkan di hari lain saja.
+C04,U03,2026-11-09,2,assistant,"Oke, hari Rabu tidak akan dijadwalkan untuk lari. Aku pakai hari lain yang tersedia."
+C05,U02,2026-10-12,1,user,"Saya biasa jalan kaki sore bersama istri di sekitar kompleks. Saya kurang suka lari, lebih nyaman jalan cepat."
+C05,U02,2026-10-12,2,assistant,"Baik, Pak. Saya catat: jalan kaki sore bersama istri di sekitar kompleks, dan Bapak lebih nyaman jalan cepat daripada lari."
+C06,U05,2026-10-26,1,user,"Akhir pekan aku suka jalan santai bareng anakku, jadi itu waktu keluarga buatku."
+C06,U05,2026-10-26,2,assistant,Dicatat. Jalan santai bersama anak di akhir pekan jadi waktu keluargamu.
+C07,U10,2026-11-23,1,user,"Minggu ini aku kurang tidur karena lembur, larinya jadi terasa berat. Targetku sub-50 menit untuk 10K."
+C07,U10,2026-11-23,2,assistant,Terima kasih sudah cerita. Aku catat kamu kurang tidur karena lembur dan targetmu 10K di bawah 50 menit.
+C08,U07,2026-11-02,1,user,Minggu kemarin aku absen olahraga seminggu penuh karena ujian akhir. Sekarang mau mulai lagi.
+C08,U07,2026-11-02,2,assistant,Tidak apa-apa. Aku catat absen satu minggu karena ujian akhir. Kita mulai lagi dengan ritme yang nyaman.
+C09,U09,2026-10-14,1,user,"Aku ingin pelan-pelan belajar jogging, tapi tetap mau jalan cepat sebagai dasarnya."
+C09,U09,2026-10-14,2,assistant,"Siap. Jalan cepat tetap jadi dasar, jogging ditambahkan sedikit demi sedikit."
+C10,U04,2026-10-17,1,user,"Aku selalu long run tiap Sabtu pagi, jadi jangan taruh latihan berat di hari Jumat."
+C10,U04,2026-10-17,2,assistant,"Oke, long run Sabtu pagi kucatat. Hari Jumat hanya untuk latihan ringan."

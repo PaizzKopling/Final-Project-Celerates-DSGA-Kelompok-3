@@ -1,0 +1,93 @@
+---
+doc_id: KB01
+title: NHS Couch to 5K - 9-Week Beginner Running Plan (summary)
+source_name: NHS Better Health (UK National Health Service)
+source_url: https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan
+source_page_modified: 2026-12-04
+accessed_date: 2026-12-10
+language: en
+topics: beginner running, run-walk intervals, warm-up, cool-down, weekly progression, rest days
+---
+
+## Overview
+Couch to 5K is a free beginner running programme from the NHS. It lasts 9 weeks and has 3 runs per week. Every session mixes walking and running, and the running parts get longer as the weeks go by. By the end of week 9 a person is running for 30 minutes without stopping. The idea is to run at a pace that feels comfortable. Time on your feet matters more than speed.
+
+## Rest days
+The plan asks for a rest day between runs. Rest gives the body time to recover and lowers the chance of injury, so it counts as part of the training, not as lost time.
+
+## How to follow the plan
+There are three ways to follow it: the free NHS Couch to 5K app (audio coaching, times each interval, tracks progress), the plan written on the NHS page, or a printable PDF. Anyone who is worried about their health should talk to a GP before starting.
+
+## Structure of every session
+Each run has the same frame: light stretching, a 5-minute warm-up walk, the run/walk part of the day, a 5-minute cool-down walk, and stretching again. The 10 minutes of warm-up and cool-down walking are included in the session totals below.
+
+## Warm-up
+Do a few stretches that move the muscles and joints through their full range, then walk for 5 minutes at a gentle pace. The walk raises the heart rate gradually and warms the muscles. Listen to your body and stop if something does not feel right.
+
+## Cool-down
+End each run with a 5-minute walk so the heart rate can come back to normal. Stretching afterwards helps the muscles recover, can stop them feeling tight the next day, and may lower injury risk.
+
+## Preparation and gear
+- Food: a light snack rich in carbohydrate 1 to 2 hours before running, for example a banana or a slice of toast.
+- Clothes: anything comfortable to move in, plus running shoes that support the feet.
+- Visibility: wear reflective clothing and choose well-lit routes when it is dark.
+- Water: carry a bottle and take small sips, especially in warm weather or on longer runs.
+- Timing: use a watch, stopwatch or phone timer, or let the app keep time.
+
+## Couch to 5K Week 1
+Week 1 of the NHS Couch to 5K plan has 3 identical runs of about 28.5 minutes each, including the 5-minute warm-up walk and 5-minute cool-down walk. Main part: run 1 minute, walk 1.5 minutes, repeated 7 times, then one last 1-minute run.
+
+## Couch to 5K Week 2
+Week 2 has 3 identical runs of about 29 minutes each, including warm-up and cool-down walks. Main part: run 1.5 minutes, walk 2 minutes, repeated 5 times, then one last 1.5-minute run.
+
+## Couch to 5K Week 3
+Week 3 has 3 identical runs of about 25 minutes each, including warm-up and cool-down walks. Main part: run 1.5 min, walk 1.5 min, run 3 min, walk 3 min, run 1.5 min, walk 1.5 min, then a final 3-minute run.
+
+## Couch to 5K Week 4
+Week 4 has 3 identical runs of about 31.5 minutes each, including warm-up and cool-down walks. Main part: run 3 min, walk 1.5 min, run 5 min, walk 2.5 min, run 3 min, walk 1.5 min, then a final 5-minute run.
+
+## Couch to 5K Week 5
+Week 5 is the halfway point, and its three runs differ. Totals include the warm-up and cool-down walks.
+- Run 1 (about 31 min): run 5, walk 3, run 5, walk 3, final run 5 (minutes).
+- Run 2 (about 31 min): run 8, walk 5, final run 8 (minutes).
+- Run 3 (about 30 min): one continuous 20-minute run. This is the first non-stop 20-minute run in the plan.
+
+## Couch to 5K Week 6
+Week 6 goes back to intervals before the next jump. Totals include the warm-up and cool-down walks.
+- Run 1 (about 34 min): run 5, walk 3, run 8, walk 3, final run 5 (minutes).
+- Run 2 (about 33 min): run 10, walk 3, final run 10 (minutes).
+- Run 3 (about 35 min): one continuous 25-minute run.
+
+## Couch to 5K Week 7
+Week 7: all 3 runs are one continuous 25-minute run, about 35 minutes per session including the warm-up and cool-down walks.
+
+## Couch to 5K Week 8
+Week 8: all 3 runs are one continuous 28-minute run, about 38 minutes per session including the warm-up and cool-down walks.
+
+## Couch to 5K Week 9
+Week 9 is the final week: all 3 runs are one continuous 30-minute run, about 40 minutes per session including the warm-up and cool-down walks.
+
+## Milestones
+- First 20-minute continuous run: week 5, run 3.
+- First 25-minute continuous run: week 6, run 3.
+- 28-minute runs: week 8.
+- 30-minute runs and plan complete: week 9.
+
+## Tips from the plan
+- Posture: keep the head up, back straight and shoulders relaxed.
+- Breathing: from week 4 the plan suggests matching breath to steps, in for 3 steps and out for 2, while staying relaxed.
+- Pace: go at your own pace and focus on time, not speed.
+- Repeating: it is fine to repeat a run or a whole week if you do not feel ready to move on.
+- Motivation: music or a podcast, a new route, or running with a friend can help with longer runs. In hot weather, run in the cooler morning.
+- Slowing down: you may slow to a walk when you need a break.
+
+## After week 9
+Finishing the plan is an achievement whatever the starting point, and someone who has not finished can come back to the plan at any time. A suggested next step is Parkrun, a free weekly 5 km event where people walk, jog or run at their own pace with no time limit. The NHS also offers a downloadable certificate for finishers.
+
+## Quick facts
+- Programme length: 9 weeks.
+- Runs per week: 3, with a rest day between runs.
+- Every session starts with a 5-minute warm-up walk and ends with a 5-minute cool-down walk.
+- Week 1 pattern: 1 minute run and 1.5 minutes walk, repeated 7 times plus a final 1-minute run.
+- First continuous 20-minute run: week 5, run 3.
+- Final target: 30 minutes of continuous running in week 9.

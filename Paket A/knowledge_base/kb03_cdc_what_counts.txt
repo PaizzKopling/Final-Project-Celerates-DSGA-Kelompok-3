@@ -1,0 +1,48 @@
+---
+doc_id: KB03
+title: CDC - What Counts as Physical Activity for Adults (summary)
+source_name: US Centers for Disease Control and Prevention (CDC)
+source_url: https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html
+source_page_date: 2023-12-06
+accessed_date: 2026-12-10
+language: en
+topics: moderate vs vigorous intensity, talk test, examples of activities, minute equivalence, muscle strengthening details, older adults
+---
+
+## Aerobic activity
+Aerobic activity, often called cardio, makes you breathe harder and your heart beat faster. Only activity at a moderate or vigorous intensity counts toward the aerobic guideline. Intensity simply means how hard the body is working. The weekly goal is 150 minutes of moderate activity, or 75 minutes of vigorous activity, or an equivalent combination, and it can be spread over the week.
+
+## Moderate intensity
+At moderate intensity you breathe harder, your heart rate goes up and you start to sweat. The talk test: you can still talk, but you could not sing the words of a favourite song.
+Examples: walking fast, water aerobics, cycling on flat ground or with few hills, doubles tennis, pushing a lawn mower.
+
+## Vigorous intensity
+At vigorous intensity you breathe hard and fast and your heart rate is higher than at moderate intensity. The talk test: you cannot say more than a few words without stopping to take a breath.
+Examples: jogging or running, swimming laps, cycling fast or uphill, singles tennis, basketball.
+
+## Moderate versus vigorous: the time rule
+A handy rule of thumb is that 1 minute of vigorous activity is worth about 2 minutes of moderate activity. Adults can do moderate activity, vigorous activity or a mix of the two.
+
+## Intensity is personal
+Fitness levels differ. The same walk may feel moderate to one person and vigorous to another, depending on fitness, comfort and health condition. What matters is choosing activity that suits your own abilities.
+
+## Moving up to more vigorous activity
+To do more vigorous activity, replace moderate activities such as brisk walking with harder ones such as jogging, and do it gradually. People with a history of chronic disease should tell their doctor before increasing activity, including before moving to more vigorous activity.
+
+## Muscle-strengthening: what counts
+Adults need muscle-strengthening work on at least 2 days a week, in addition to aerobic activity. To get benefits, work until it is hard to do another repetition without help.
+- A repetition is one complete movement, such as one push-up or one lift.
+- Aim for 8 to 12 repetitions of an exercise; that group is one set.
+- Do at least 1 set; doing 2 or 3 sets brings more benefit.
+- Work all the major muscle groups: legs, hips, back, chest, abdomen, shoulders and arms.
+Examples: lifting weights, resistance bands, body-weight exercises such as push-ups or sit-ups, digging in the garden, some yoga poses.
+
+## Children and older adults
+Children and teenagers aged 6 to 17 need 60 minutes or more of moderate-to-vigorous activity every day. Adults aged 65 and over need at least 150 minutes of moderate activity a week and 2 days of muscle strengthening, and they should also do activities that improve balance.
+
+## Quick facts
+- Moderate: can talk but not sing. Examples: fast walking, easy cycling, doubles tennis.
+- Vigorous: cannot say more than a few words without a breath. Examples: jogging, running, swimming laps, fast or hill cycling.
+- 1 minute vigorous is roughly 2 minutes moderate.
+- Strength sets: 8 to 12 repetitions per set, at least 1 set, on 2 or more days a week.
+- Adults 65 and over also need balance activities.
