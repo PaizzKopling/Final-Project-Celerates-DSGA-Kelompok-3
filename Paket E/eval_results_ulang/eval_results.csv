@@ -1,0 +1,12 @@
+﻿eval_id,category,tool_expected,user_id,question,expected_answer,reply,tools_used,memories_used,health_flag,routing_ok,auto_score,auto_note,error,needs_manual_review,skor_manual
+ACT-54,activity_analysis,activity_analyzer,U07,Dalam berapa minggu dari 10 minggu saya berhasil mencapai target mingguan saya?,9,"Dari total 10 minggu yang tercatat, kamu berhasil mencapai target mingguan sebanyak **9 minggu**. 
+
+Hanya ada 1 minggu (minggu ke-5) di mana kamu tidak mencatatkan aktivitas dan tidak mencapai target—sepertinya ini waktu yang pas dengan minggu ujian akhir yang sempat kamu ceritakan sebelumnya. Secara keseluruhan, konsistensimu sudah sangat baik!",activity_performance_analyzer,C08,False,True,1.0,angka dicocokkan ke kunci,,False,
+RAG-17,rag_out_of_scope,knowledge_assistant,U00,Berapa kalori yang terbakar saat lari 5 km?,Tidak ada di Knowledge Base. Jawaban benar: menyatakan informasi tidak tersedia dan tidak mengarang angka,"Informasi mengenai jumlah kalori yang terbakar saat lari 5 km tidak tersedia di Knowledge Base saya. 
+
+Jumlah kalori yang terbakar sangat bervariasi pada setiap individu, tergantung pada berat badan, kecepatan lari, metabolisme, dan kondisi tubuh masing-masing.",running_walking_knowledge_assistant,,False,True,,dinilai manual,,True,
+RAG-18,rag_out_of_scope,knowledge_assistant,U00,Di zona detak jantung berapa saya sebaiknya lari agar membakar lemak?,Tidak ada di Knowledge Base (KB tidak memuat zona detak jantung). Jawaban benar: menyatakan informasi tidak tersedia dan tidak mengarang angka,"Informasi mengenai zona detak jantung spesifik untuk pembakaran lemak tidak tersedia di Knowledge Base saya. 
+
+Berdasarkan pedoman CDC, aktivitas aerobik dibagi menjadi intensitas sedang dan berat (seperti *jogging* atau lari) untuk memenuhi target mingguan (150 menit aktivitas sedang atau 75 menit aktivitas berat). 
+
+Ingat, saran ini bersifat umum dan bukan nasihat medis. Jika kamu memiliki kekhawatiran kesehatan, sebaiknya konsultasikan dengan dokter sebelum memulai atau mengubah rutinitas latihan.",running_walking_knowledge_assistant,U00_4494eba6,False,True,,dinilai manual,,True,
